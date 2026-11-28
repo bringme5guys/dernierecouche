@@ -75,7 +75,7 @@ export const metiers = [
     title: "Parties communes et syndic",
     description:
       "Entretien régulier des halls, circulations, escaliers et locaux techniques. Contrats à l'année pour syndics, bailleurs et gestionnaires.",
-    path: null,
+    path: "/services/parties-communes-syndic",
   },
   {
     slug: "nettoyages-complexes",

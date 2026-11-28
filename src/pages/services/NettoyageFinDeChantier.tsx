@@ -20,6 +20,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ContactSection from "@/components/ContactSection";
+import AutresMetiers from "@/components/AutresMetiers";
 import Seo from "@/components/Seo";
 import { site } from "@/config/site";
 
@@ -432,6 +433,8 @@ const NettoyageFinDeChantier = () => (
             </p>
           </div>
         </section>
+
+        <AutresMetiers courant="nettoyage-fin-de-chantier" />
 
         <ContactSection />
       </main>

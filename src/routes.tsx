@@ -3,6 +3,7 @@ import App from "./App";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import NettoyageFinDeChantier from "./pages/services/NettoyageFinDeChantier";
+import PartiesCommunes from "./pages/services/PartiesCommunes";
 
 /**
  * Chaque entrée ayant un `path` concret est prérendue au build sous la
@@ -18,6 +19,10 @@ export const routes: RouteRecord[] = [
       {
         path: "services/nettoyage-fin-de-chantier",
         element: <NettoyageFinDeChantier />,
+      },
+      {
+        path: "services/parties-communes-syndic",
+        element: <PartiesCommunes />,
       },
       // Prérendue pour que GitHub Pages serve un vrai HTML de 404.
       { path: "404", element: <NotFound /> },
